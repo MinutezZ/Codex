@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Minutez Storefront
 
 Responsive Next.js App Router storefront concept for digital connectivity plans.
@@ -42,3 +43,6 @@ Remove-Item Env:MINUTEZ_ADMIN_PASSWORD
 ```
 
 Sign in with that email and password, then open `/admin` (or choose Admin dashboard from the account menu). The admin can edit and hide plans, update SLT GB tier names/prices, configure payment instructions, review private slips, approve an order only after entering its V2Ray URI, reject with a customer-facing reason, manage member access, and credit or debit member wallets. Product edits update the storefront and server-side checkout prices. Customers can follow pending reviews and receive approved configuration links at `/account`.
+=======
+# Codex
+>>>>>>> f4344ebd8e8bceea622da0a7a4e2a1c62e9043e5
