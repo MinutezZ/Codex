@@ -19,7 +19,7 @@ export default function LegalPolicyPage({ slug }: { slug: keyof typeof legalPoli
       <div className="mt-6 divide-y divide-[var(--stroke)] overflow-hidden rounded-2xl border border-[var(--stroke)] bg-[var(--surface-80)] px-5 backdrop-blur-xl sm:px-8">
         {policy.sections.map((section, index) => <section key={section.heading} className="py-6 sm:py-7">
           <h2 className="flex items-start gap-3 text-base font-semibold tracking-tight sm:text-lg"><span className="mt-0.5 font-mono text-xs text-[var(--accent)]">{String(index + 1).padStart(2, '0')}</span>{section.heading}</h2>
-          <div className="mt-3 space-y-3 pl-7 text-sm leading-7 text-[var(--text-muted)]">{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+          {section.paragraphs?.length ? <div className="mt-3 space-y-3 pl-7 text-sm leading-7 text-[var(--text-muted)]">{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div> : null}
           {section.bullets && <ul className="mt-3 space-y-2 pl-7 text-sm leading-7 text-[var(--text-muted)]">{section.bullets.map((bullet) => <li key={bullet} className="flex gap-2"><span className="mt-[11px] h-1.5 w-1.5 shrink-0 rounded-full bg-[var(--accent)]"/>{bullet}</li>)}</ul>}
         </section>)}
       </div>

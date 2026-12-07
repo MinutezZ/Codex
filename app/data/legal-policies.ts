@@ -1,7 +1,7 @@
 export type LegalPolicy = {
   title: string;
   summary: string;
-  sections: { heading: string; paragraphs: string[]; bullets?: string[] }[];
+  sections: { heading: string; paragraphs?: string[]; bullets?: string[] }[];
 };
 
 export const legalPolicies: Record<string, LegalPolicy> = {
