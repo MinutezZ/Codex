@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44" fill="none">
+  <defs><linearGradient id="minutez" x1="5" y1="5" x2="39" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#0284C7"/></linearGradient></defs>
+  <path d="M5 37V8h7l10 12L32 8h7v29h-8V20L22 31 13 20v17H5Z" fill="url(#minutez)"/>
+  <path d="m23 13-5 10h5l-2 8 9-13h-6l3-5h-4Z" fill="#090A0F" fill-opacity=".8"/>
+</svg>

@@ -1,0 +1,5 @@
+node_modules/
+.next/
+.minutez-data/
+.env*
+!.env.example
